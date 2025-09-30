@@ -1,0 +1,64 @@
+.user-card {
+  max-width: 300px;
+  margin: 0 auto;
+  border: 1px solid #dcdcdc;
+  padding: .05rem .5rem;
+}
+
+.avatar {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  margin-bottom: 0.5rem;
+}
+
+.user-name {
+  font-weight: 600;
+  font-size: 1rem;
+  margin-bottom: 0.25rem;
+  border: none;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  height: 100%;
+}
+
+.user-name {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.actions {
+  margin-top: auto;
+  display: flex;
+  justify-content: center;
+  gap: .75rem;
+}
+
+
+.action-btn {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+  width: 75px;
+  background: none;
+  border: 0;
+  color: #444;
+  font-size: .85rem;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+
+  i, .emoji {
+    font-size: 1.5rem;
+  }
+
+  &:hover {
+    color: #000;
+  }
+}

@@ -1,0 +1,43 @@
+h2 {
+  font-weight: 600;
+}
+
+.pagination .page-link {
+  cursor: pointer;
+}
+
+.cd-backdrop {
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,.5);
+  z-index: 1050;
+}
+
+.cd-modal {
+  position: fixed; z-index: 1060;
+  top: 50%; left: 50%; transform: translate(-50%, -50%);
+  width: min(520px, 92vw);
+  background: #fff; border-radius: .5rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,.2);
+}
+
+.cd-header, .cd-footer {
+  padding: .75rem 1rem;
+}
+
+.cd-header {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-bottom:1px solid #eee;
+}
+
+.cd-body   {
+  padding: 1rem;
+}
+
+.btn-close {
+  background: transparent;
+  border: 0;
+  font-size: 1.25rem;
+  line-height: 1;
+}

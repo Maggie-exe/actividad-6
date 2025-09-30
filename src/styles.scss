@@ -1,0 +1,10 @@
+html, body {
+  margin: 0; padding: 0;
+}
+
+@media (min-width: 992px) {
+  .col-lg-5th {
+    flex: 0 0 auto;
+    width: 20%;
+  }
+}

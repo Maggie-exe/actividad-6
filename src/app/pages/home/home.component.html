@@ -1,0 +1,40 @@
+<div *ngIf="loading" class="alert alert-info">Cargando...</div>
+<div *ngIf="error" class="alert alert-danger">{{ error }}</div>
+<div *ngIf="success" class="alert alert-success">{{ success }}</div>
+
+
+<div *ngIf="!loading">
+  <div *ngIf="users.length === 0" class="alert alert-warning">
+    No hay usuarios que mostrar.
+  </div>
+
+  <div class="row gx-2 gy-3" *ngIf="users.length > 0">
+    <div class="col-12 col-sm-6 col-md-4 col-lg-5th" *ngFor="let u of users">
+<app-user-card [user]="u" (delete)="onDelete($event)" (update)="onUpdate($event)"></app-user-card>
+    </div>
+  </div>
+
+<nav class="mt-4" *ngIf="!loading && users.length > 0 && totalPages > 1">
+  <ul class="pagination justify-content-center">
+    <li class="page-item" [class.disabled]="page === 1">
+      <button class="page-link" (click)="load(page - 1)" [disabled]="page === 1">«</button>
+    </li>
+
+    <li class="page-item" *ngFor="let p of pagesArray()" [class.active]="page === p">
+      <button class="page-link" (click)="load(p)">{{ p }}</button>
+    </li>
+
+    <li class="page-item" [class.disabled]="page === totalPages">
+      <button class="page-link" (click)="load(page + 1)" [disabled]="page === totalPages">»</button>
+    </li>
+  </ul>
+</nav>
+
+
+</div>
+<app-confirm-dialog
+  *ngIf="showConfirm"
+  [user]="toDelete!"
+  (accept)="confirmDelete()"
+  (cancel)="cancelDelete()">
+</app-confirm-dialog>

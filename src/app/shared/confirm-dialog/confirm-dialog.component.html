@@ -1,0 +1,19 @@
+<div class="cd-backdrop"></div>
+
+<div class="cd-modal" role="dialog" aria-modal="true">
+  <div class="cd-header">
+    <span>
+      ¿Deseas borrar al usuario {{ user?.first_name }} {{ user?.last_name }}?
+    </span>
+    <button type="button" class="cd-x" aria-label="Cerrar" (click)="cancel.emit()">&times;</button>
+  </div>
+
+  <div class="cd-footer">
+    <button class="btn btn-outline-secondary" type="button" (click)="cancel.emit()">
+      {{ cancelText }}
+    </button>
+    <button class="btn btn-primary" type="button" (click)="accept.emit()">
+      {{ acceptText }}
+    </button>
+  </div>
+</div>

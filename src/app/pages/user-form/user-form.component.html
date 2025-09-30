@@ -1,0 +1,52 @@
+<div class="container">
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h2 class="mb-0">{{ isEdit ? 'ACTUALIZAR USUARIO' : 'NUEVO USUARIO' }}</h2>
+  </div>
+
+<div *ngIf="apiSuccess" class="alert alert-success" role="alert">
+  Usuario {{ apiSuccess.first_name }} {{ isEdit ? 'actualizado' : 'creado' }} con id {{ apiSuccess.id }}
+</div>
+
+
+  <form [formGroup]="form" (ngSubmit)="submit()" class="mt-3">
+    <div class="mb-3">
+      <label class="form-label">Nombre Usuario</label>
+      <input type="text" class="form-control" formControlName="first_name"
+             placeholder="Introduzca nombre de usuario">
+      <div *ngIf="isInvalid('first_name')" class="invalid-feedback d-block">
+        Introduce un nombre válido.
+      </div>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Apellido Usuario</label>
+      <input type="text" class="form-control" formControlName="last_name"
+             placeholder="Introduzca apellido de usuario">
+      <div *ngIf="isInvalid('last_name')" class="invalid-feedback d-block">
+        Introduce un apellido válido.
+      </div>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Email Usuario</label>
+      <input type="email" class="form-control" formControlName="email"
+             placeholder="Introduzca email de usuario">
+      <div *ngIf="isInvalid('email')" class="invalid-feedback d-block">
+        Introduce un email válido.
+      </div>
+    </div>
+
+    <div class="mb-4">
+      <label class="form-label">Imagen Usuario</label>
+      <input type="url" class="form-control" formControlName="image"
+             placeholder="Introduzca url de foto usuario">
+      <div *ngIf="isInvalid('image')" class="invalid-feedback d-block">
+        Introduce una URL válida.
+      </div>
+    </div>
+
+    <button class="btn btn-primary" type="submit" [disabled]="loading">
+      {{ loading ? 'Guardando...' : 'Guardar' }}
+    </button>
+  </form>
+</div>

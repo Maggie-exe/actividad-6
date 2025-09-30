@@ -1,0 +1,23 @@
+.app-wrapper {
+  max-width: 1400px;
+  margin: 0 auto;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,.05);
+  border-radius: .5rem;
+  overflow: hidden;
+}
+
+.app-header {
+  background-color: #fff;
+  border-bottom: 1px solid #ddd;
+}
+
+.app-header .nav-link {
+  color: #333;
+  font-weight: 500;
+}
+
+.app-header .nav-link.active {
+  color: #d63384;
+}
+

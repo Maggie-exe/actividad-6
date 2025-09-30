@@ -1,0 +1,59 @@
+.cd-backdrop {
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,.5);
+  z-index: 1050;
+}
+
+.cd-modal {
+  position: fixed; z-index: 1060;
+  top: 50%; left: 50%; transform: translate(-50%, -50%);
+  width: min(520px, 92vw);
+  background: #fff; border-radius: .5rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,.2);
+}
+
+.cd-header, .cd-footer { padding: .75rem 1rem; }
+.cd-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid #eee;
+}
+
+.cd-header span {
+  font-weight: bold;
+}
+
+
+.cd-message {
+  font-weight: 700;
+}
+
+.cd-x {
+  background: transparent;
+  border: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0;
+  margin-left: 1rem;
+}
+.cd-body   {
+  padding: 1rem;
+}
+
+.cd-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  padding: 0.75rem 1.25rem;
+}
+
+.btn-close {
+  background: transparent;
+  border: none;
+  font-size: 1.25rem;
+  cursor: pointer;
+}
